@@ -30,13 +30,11 @@
   font-weight: 500;
   transition: all 0.2s ease;
 }
-
 .view-toggle button.active {
   background: var(--primary-color);
   color: white;
   border-color: var(--primary-color);
 }
-
 .search-container {
   background: white;
   padding: 1.5rem;
@@ -44,7 +42,6 @@
   border: 1px solid var(--border-color);
   margin-bottom: 2rem;
 }
-
 .basic-search {
   display: flex;
   gap: 1rem;

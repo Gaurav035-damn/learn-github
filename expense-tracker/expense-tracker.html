@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="expense-tracker.css">
     <title>Expense Tracker</title>
 </head>
 <body>
@@ -24,5 +25,74 @@
       </menu>
     </nav>
    <h1>Expense Tracker</h1> 
+  <div class="add-container">
+    <h1>Add Expense</h1>
+    <div class="add-field">
+      <label for="description">Description:</label>
+      <input type="text" id="description" placeholder="Add a description:"/>
+    </div>
+    <div class="add-field">
+      <label for="amount">Amount:</label>
+      <input type="number" id="amount" placeholder="Add Amount:"/>
+    </div>
+    <div class="add-field">
+      <label for="category">Category:</label>
+      <select id="category">
+                <option value="food">Food</option>
+                <option value="snacks">Snacks</option>
+                <option value="stat">Stationery</option>
+                <option value="prog">Protein/Gym Related</option>
+                <option value="utli">Utlities</option>
+                <option value="fun">Fun Spend/Through Savings</option>
+              </select>
+    </div>
+    <div class="add-field">
+      <label for="reason">Reason:</label>
+      <input type="text" id="reason" placeholder="Reason for spend:"/>
+    </div>
+    <div class="add-field">
+      <label for="date">Date:</label>
+      <input type="date" id="date"/>
+    </div>
+    <div class="add-expense">
+      <button id="add-expense" class="primary-button">Add Expense</button>
+    </div>
+  </div>
+  <div class="expense-container">
+    <h1>Expenses List</h1>
+    <table id="expense-table" class="books-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Description</th>
+              <th>Category</th>
+              <th>Amount</th>
+              <th>Reason</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="expense-body"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Total</td>
+              <td id="total-amount">₹0.00</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+        <template id="expense-row-template">
+      <tr>
+        <td class="cell-date"></td>
+        <td class="cell-description"></td>
+        <td class="cell-category"></td>
+        <td class="cell-amount"></td>
+        <td class="cell-reason"></td>
+        <td> 
+          <button id="delete-btn" class="delete-btn">Delete</button>
+        </td>
+      </tr>
+    </template>
+      </div>
+  <script src="expense-tracker.js"></script>
 </body>
 </html>
